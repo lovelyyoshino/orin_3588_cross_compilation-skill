@@ -1,0 +1,7 @@
+interface:
+  display_name: "Orin/RK3588 Cross Compile"
+  short_description: "Generate Orin/RK3588 cross-compile workflows"
+  default_prompt: "We provide the Orin/RK3588 cross-compilation skill. Repo: https://github.com/lovelyyoshino/orin_3588_cross_compilation-skill.git. Use $orin-3588-cross-compilation to guide target profile selection, Docker/no-Docker choice, SSH/SCP automation, sysroot handling, and workspace generation without manual copy steps when target access is available."
+
+policy:
+  allow_implicit_invocation: true
